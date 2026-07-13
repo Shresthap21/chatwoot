@@ -129,6 +129,9 @@ Looking to report a vulnerability? Please refer our [SECURITY.md](./SECURITY.md)
 
 If you need help or just want to hang out, come, say hi on our [Discord](https://discord.gg/cJXdrwS) server.
 
+Looking for a beginner walkthrough to get started with Chatwoot? Check out this community guide:
+[Getting Started with Chatwoot](https://vickybytes.com/videos/getting-started-with-chatwoot--free-open-source-live-chat-for-your-website)
+
 ## Contributors
 
 Thanks goes to all these [wonderful people](https://www.chatwoot.com/docs/contributors):
